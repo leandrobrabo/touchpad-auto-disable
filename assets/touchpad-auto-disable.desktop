@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Touchpad Auto Disable
+GenericName=Automação de touchpad
+Comment=Desativa o touchpad automaticamente quando um mouse USB ou Bluetooth é conectado
+Exec=touchpad-auto-disable
+Icon=touchpad-auto-disable
+Terminal=false
+Categories=Utility;HardwareSettings;
+Keywords=touchpad;trackpad;mouse;xinput;udev;libinput;wayland;gnome;
+StartupNotify=true
+StartupWMClass=touchpad-auto-disable

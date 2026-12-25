@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "touchpad-auto-disable"
+version = "1.0.0"
+description = "Desativa automaticamente o touchpad quando um mouse USB ou Bluetooth é conectado"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["PyQt6>=6.4", "pyudev>=0.24"]
+
+[project.scripts]
+touchpad-auto-disable = "touchpad_auto_disable.main:main"
+
+[tool.setuptools.packages.find]
+include = ["touchpad_auto_disable*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

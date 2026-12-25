@@ -1,0 +1,18 @@
+[Unit]
+Description=Touchpad Auto Disable (daemon)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/touchpad-auto-disable --daemon
+Restart=on-failure
+RestartSec=2
+RestartPreventExitStatus=2
+Environment=PYTHONUNBUFFERED=1
+# O daemon precisa das variáveis da sessão gráfica (DISPLAY, XAUTHORITY,
+# WAYLAND_DISPLAY, DBUS_SESSION_BUS_ADDRESS). O código tenta descobrir
+# DISPLAY/WAYLAND_DISPLAY automaticamente caso o systemd não as tenha.
+
+[Install]
+WantedBy=default.target
